@@ -81,8 +81,7 @@
       var key = link.getAttribute("data-nav");
       var active = false;
       if (key === "home") active = path === "/" || /\/index\.html$/.test(path);
-      if (key === "pan") active = /\/pan(\/|$)/.test(path);
-      if (key === "editor") active = /\/edit(\/|$)|local-editor\.html$/.test(path);
+      if (key === "game") active = /\/game(\/|$)/.test(path);
       if (active) link.setAttribute("aria-current", "page");
     });
   }
@@ -419,4 +418,32 @@
 
     paint(nearestIndex());
   }
+
+  /* ---------- 顶部阅读进度 ---------- */
+
+  var progress = doc.createElement("div");
+  progress.className = "page-progress";
+  progress.setAttribute("aria-hidden", "true");
+  doc.body.appendChild(progress);
+
+  var progressBusy = false;
+
+  function paintProgress() {
+    var max = doc.documentElement.scrollHeight - window.innerHeight;
+    var ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    progress.style.width = (ratio * 100).toFixed(2) + "%";
+    progressBusy = false;
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (progressBusy) return;
+      progressBusy = true;
+      window.requestAnimationFrame(paintProgress);
+    },
+    { passive: true }
+  );
+  window.addEventListener("resize", paintProgress);
+  paintProgress();
 })();
