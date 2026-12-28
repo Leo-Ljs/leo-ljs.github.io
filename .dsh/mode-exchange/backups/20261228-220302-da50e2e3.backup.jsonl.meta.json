@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "kind": "backup",
+  "backedUpAt": 1798466582906,
+  "sessionId": "session-da50e2e3-4c1c-4eb1-9e7d-03055190ce83",
+  "header": {
+    "version": 4,
+    "id": "session-da50e2e3-4c1c-4eb1-9e7d-03055190ce83",
+    "createdAt": 1794640265797,
+    "cwd": "E:\\leo-ljs.github.io",
+    "isSeeded": false,
+    "delegationDepth": 0,
+    "agentPreset": "ops-ptc"
+  },
+  "inheritedEventCount": 0,
+  "eventCount": 6001,
+  "sha256": "123262638f309bd524328b58cc6a87b9dacfe0878da806bb1d133b59c9598a0b"
+}

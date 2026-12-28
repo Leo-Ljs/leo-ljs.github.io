@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "exportedAt": 1798466579820,
+  "exportedAtText": "2026-12-28T14:02:59.820Z",
+  "sourceMode": "ops-ptc",
+  "sessionId": "session-da50e2e3-4c1c-4eb1-9e7d-03055190ce83",
+  "title": "未命名会话（da50e2e3）",
+  "sourceReader": "sessionQuery",
+  "header": {
+    "version": 4,
+    "id": "session-da50e2e3-4c1c-4eb1-9e7d-03055190ce83",
+    "createdAt": 1794640265797,
+    "cwd": "E:\\leo-ljs.github.io",
+    "isSeeded": false,
+    "delegationDepth": 0,
+    "agentPreset": "ops-ptc"
+  },
+  "inheritedEventCount": 0,
+  "eventCount": 6001,
+  "messageCount": 634,
+  "toolCallCount": 388,
+  "toolResultCount": 405,
+  "sha256": "123262638f309bd524328b58cc6a87b9dacfe0878da806bb1d133b59c9598a0b",
+  "logFile": "E:\\leo-ljs.github.io\\.dsh\\mode-exchange\\exports\\20261228-220259-da50e2e3.jsonl"
+}

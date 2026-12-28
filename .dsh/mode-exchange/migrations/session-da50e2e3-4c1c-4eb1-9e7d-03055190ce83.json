@@ -1,0 +1,19 @@
+{
+  "sourceSessionId": "session-da50e2e3-4c1c-4eb1-9e7d-03055190ce83",
+  "sourceTitle": "未命名会话（da50e2e3）",
+  "sourceMode": "ops-ptc",
+  "status": "done",
+  "targetSessionId": "session-447e45a1-16c7-46ee-a1d0-074c604b053d",
+  "targetMode": "flash-lean-ptc-v3",
+  "logPath": "E:\\leo-ljs.github.io\\.dsh\\mode-exchange\\exports\\20261228-220259-da50e2e3.jsonl",
+  "metaPath": "E:\\leo-ljs.github.io\\.dsh\\mode-exchange\\exports\\20261228-220259-da50e2e3.meta.json",
+  "backupPath": "E:\\leo-ljs.github.io\\.dsh\\mode-exchange\\backups\\20261228-220302-da50e2e3.backup.jsonl",
+  "jobId": "ded35cdf-677c-4bcc-a52a-7b6879a9f4be",
+  "step": 7,
+  "error": null,
+  "note": null,
+  "deleteOld": true,
+  "team": false,
+  "startedAt": 1798466578830,
+  "updatedAt": 1798466583190
+}
